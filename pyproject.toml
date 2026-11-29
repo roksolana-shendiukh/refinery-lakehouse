@@ -23,13 +23,13 @@ producer = [
     "websockets>=13",
 ]
 app = [
-    "dash>=4.5,<5",
+    "dash>=4.5.1,<5",
     "dash-leaflet>=1.1,<2",
     "gunicorn>=27.0.1",
-    "databricks-sql-connector>=4",
+    "databricks-sql-connector>=4.10.0",
     "databricks-sdk",
     "pandas",
-    "openai>=3.57.0",
+    "openai>=3.60.0",
 ]
 
 [tool.uv]
