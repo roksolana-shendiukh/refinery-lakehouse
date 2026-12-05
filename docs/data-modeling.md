@@ -2,11 +2,11 @@
 
 ## Medallion layers
 
-<img src="docs/images/bronze-model.png" alt="Bronze model" width="600">
+<img src="images/bronze-model.png" alt="Bronze model" width="600">
 
-<img src="docs/images/silver-model.png" alt="Silver model" width="600">
+<img src="images/silver-model.png" alt="Silver model" width="600">
 
-<img src="docs/images/gold-model.png" alt="Gold model" width="600">
+<img src="images/gold-model.png" alt="Gold model" width="600">
 
 | Layer | Design |
 |---|---|
@@ -40,7 +40,7 @@ Shared dimensions: `dim_date`, `dim_time`, `dim_area`, `dim_product`, `dim_fuel_
 
 ## Data contracts
 
-![Data contracts](docs/images/data-contracts.png)
+![Data contracts](images/data-contracts.png)
 
 Every column has a contract: its source, its transformation and a quality rule with a justified level.
 
