@@ -1,9 +1,8 @@
 # Streaming and the live map
 
-![Streaming](docs/images/streaming.png)
+![Streaming](images/streaming.png)
 
-Live AIS positions travel from a WebSocket feed to a map in coastal operations in about a minute:
-
+Live AIS positions reach the map in coastal operations in about a minute.
 
 ## Producer · `src/ais_producer/`
 
@@ -46,11 +45,11 @@ Run it with `./scripts/run_producer.sh`. Settings come from `config/producer.env
 | Heartbeat | One log line every 60 s for the feed and for Zerobus |
 | Freshness alert | SQL alert when the landing table gets no data for 20 min |
 
-<img src="docs/images/live-alert.png" alt="Freshness alert" width="700">
+<img src="images/live-alert.png" alt="Freshness alert on the landing table" width="700">
 
 ## Live pipeline · `src/refinery/live/`
 
-<img src="docs/images/live-pipeline.png" alt="Live pipeline" width="700">
+<img src="images/live-pipeline.png" alt="Live pipeline in Databricks" width="700">
 
 `refinery-ais-live` is a triggered, serverless Lakeflow pipeline.
 
@@ -65,10 +64,23 @@ Run it with `./scripts/run_producer.sh`. Settings come from `config/producer.env
 
 ## Live map app · `src/apps/live_map/`
 
-<img src="docs/images/live-app.png" alt="Live map app" width="700">
+A Databricks App (Dash + Leaflet) deployed by the same bundle as the pipeline.
 
-A Databricks App (Dash + Leaflet) deployed by the same bundle.
+<img src="images/live-app.png" alt="The live map app deployed in Databricks" width="700">
 
+<p>
+  <img src="images/live-map-overview.png" alt="Live map: all coasts" width="49%">
+  <img src="images/live-map-tanker.png" alt="Live map: tanker details" width="49%">
+</p>
+<p>
+  <img src="images/live-map-congestion.png" alt="Live map: high congestion in San Francisco Bay" width="49%">
+  <img src="images/live-map-terminals.png" alt="Terminals ranked by tankers waiting" width="49%">
+</p>
+
+- **Map and terminals:**
+  - tankers by status: underway, waiting at anchor, at berth;
+  - terminal zones colored by congestion;
+  - a Terminals tab ranks the zones by tankers waiting, and a click opens the zone on the map.
 - **Refresh:** every 15 s, through a cache shared by all viewers, so the warehouse gets one query per interval however many people watch.
 - **On failure:** if a refresh fails, the last good data stays on the map, with a badge saying so.
 - **Smooth updates:** markers keep stable ids, so a refresh moves them in place without resetting zoom.
