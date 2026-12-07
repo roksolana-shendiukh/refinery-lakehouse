@@ -602,7 +602,7 @@ wheels = [
 
 [[package]]
 name = "databricks-sdk"
-version = "0.171.0"
+version = "0.172.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -611,9 +611,9 @@ dependencies = [
     { name = "requests" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/14/f8/2f3253a2c81709a3162d11306abb807454d9e12b2f47acc743a76071dc14/databricks_sdk-0.171.0.tar.gz", hash = "sha256:8ce4bb80cf1c97c4d05d884e5d335b1e63d208c94f328ac292551db6f8850202", size = 1372881, upload-time = "2026-11-25T05:25:17.343Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ef/c5/b48cce20794c0ae2ab844d4768da75b231b65c62436f52e90c650247d7ee/databricks_sdk-0.172.0.tar.gz", hash = "sha256:26d5239d1ebc03d4ecfbb64a6e5aa46fa27e9e49b657fd516ac69d582839b50f", size = 1380695, upload-time = "2026-12-03T04:32:01.899Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ba/b0/a37d59eb87e70146f1f1f60e9d9c3e6bd19e448f32491b9ceb3e03c06bc7/databricks_sdk-0.171.0-py3-none-any.whl", hash = "sha256:0efed3de4340a9e84c1d7899ab99bca43bb548bffb29236cef85ed99b09040be", size = 1316201, upload-time = "2026-11-25T05:25:15.473Z" },
+    { url = "https://files.pythonhosted.org/packages/32/98/d68fa011f0d2f588dc02c756898f46aafb2ddc9e74ca3eb2413dc4409bda/databricks_sdk-0.172.0-py3-none-any.whl", hash = "sha256:4959d3b5e754289200b1120674aef0e2a49ed9fa2b0e3c57bba11cd6493f04b0", size = 1323273, upload-time = "2026-12-03T04:32:00.221Z" },
 ]
 
 [[package]]
@@ -1382,7 +1382,7 @@ wheels = [
 
 [[package]]
 name = "openai"
-version = "3.62.2"
+version = "3.63.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -1392,9 +1392,9 @@ dependencies = [
     { name = "sniffio" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0e/09/8a37514fb228f011d1f579ee6b43d80444fefbdd73c2927c9f7393f56fe2/openai-3.62.2.tar.gz", hash = "sha256:5e8e1dcfd6155fb045d6405f7c6f915a261fd23b54c08dcf27932074244e1eac", size = 2419656, upload-time = "2026-12-02T02:36:01.734Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a3/f9/8cd6cb229260dd80be128079f27c705ffe2e828cad446b73d3b72b3da942/openai-3.63.0.tar.gz", hash = "sha256:d97e2cc745641c855140205671aea7b5d262219764340916ee4d96b94c806ce4", size = 2419406, upload-time = "2026-12-03T05:41:34.297Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9c/0f/a81140aca413b216edd62df525b35a876b51e2ecbb4da3cee916f47dcac3/openai-3.62.2-py3-none-any.whl", hash = "sha256:8b8cc1e3f7455c2df34372fa2762d00ea87b86dadfd9799ae32124a3e74b9f2f", size = 2482929, upload-time = "2026-12-02T02:35:59.356Z" },
+    { url = "https://files.pythonhosted.org/packages/7b/b7/ef0bc74ed9d6d0c79a0b50bb36963a184a4631385eb1354c01630251b534/openai-3.63.0-py3-none-any.whl", hash = "sha256:51dbe5be02a11eb18b8ac35f2e89bdfbed42b40516f371648197bf7c4e721625", size = 2483418, upload-time = "2026-12-03T05:41:32.002Z" },
 ]
 
 [[package]]
@@ -1861,7 +1861,7 @@ app = [
     { name = "databricks-sdk" },
     { name = "databricks-sql-connector", specifier = ">=4.10.0" },
     { name = "gunicorn", specifier = ">=27.0.1" },
-    { name = "openai", specifier = ">=3.62.2" },
+    { name = "openai", specifier = ">=3.63.0" },
     { name = "pandas" },
 ]
 dev = [
