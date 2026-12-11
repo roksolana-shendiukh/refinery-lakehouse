@@ -55,6 +55,7 @@ Behind them, **data engineers** watch a data quality dashboard, so everyone can 
 | Streaming and the live map | [docs/streaming.md](docs/streaming.md) |
 | CI/CD | [docs/cicd.md](docs/cicd.md) |
 | Security | [docs/security.md](docs/security.md) |
+| Data quality | [docs/data-quality.md](docs/data-quality.md) |
 
 ## License
 
