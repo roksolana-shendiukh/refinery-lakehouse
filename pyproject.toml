@@ -26,10 +26,10 @@ app = [
     "dash>=4.5.2,<5",
     "dash-leaflet>=1.1,<2",
     "gunicorn>=27.0.1",
-    "databricks-sql-connector>=4.10.0",
+    "databricks-sql-connector>=4.11.0",
     "databricks-sdk",
     "pandas",
-    "openai>=3.63.0",
+    "openai>=3.66.0",
 ]
 
 [tool.uv]
