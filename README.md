@@ -56,6 +56,7 @@ Behind them, **data engineers** watch a data quality dashboard, so everyone can 
 | CI/CD | [docs/cicd.md](docs/cicd.md) |
 | Security | [docs/security.md](docs/security.md) |
 | Data quality | [docs/data-quality.md](docs/data-quality.md) |
+| Monitoring | [docs/monitoring.md](docs/monitoring.md) |
 
 ## License
 
