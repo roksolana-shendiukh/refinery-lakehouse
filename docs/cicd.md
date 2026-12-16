@@ -24,6 +24,7 @@ and an automatic deploy. Nobody deploys PROD from a laptop.
 | Reviewed changes | 1 approval required |
 | Green checks first | ruff, 592 tests, bundle validate |
 | Plan before deploy | `terraform plan`, `bundle plan` |
+| Remote state | Terraform state in HCP Terraform (workspace `refinery-infra-prod`), outside GitHub; `plan` and `apply` run in GitHub Actions |
 | Drift reset | Every deploy brings PROD back to what is in Git |
 | Serialized deploys | Concurrency groups `deploy-prod`, `infra-prod`, `assistant`, `live-demo` |
 | Protected tables | `prevent_destroy` on Terraform tables and tags |
