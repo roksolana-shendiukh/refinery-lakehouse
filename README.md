@@ -25,7 +25,7 @@ Behind them, **data engineers** watch a data quality dashboard, so everyone can 
 | EIA API | weekly · pull | 466K rows, ≈ 150 MB, full weekly history since 2009 |
 | AIS stream | live · push | ≈ 9 messages/s, ≈ 430 MB a day, 3 U.S. coastal areas |
 | Reference CSVs | on change | 7 tables, 361 rows: link EIA codes and AIS positions to ports and regions |
-| EIA articles | on demand | 218 articles, 545 chunks for the assistant |
+| EIA articles | on demand | 218 pages (216 articles + 2 STEO sections), 545 chunks for the assistant |
 
 ## What was built
 
@@ -53,6 +53,7 @@ Behind them, **data engineers** watch a data quality dashboard, so everyone can 
 | Architecture | [docs/architecture.md](docs/architecture.md) |
 | Data modeling | [docs/data-modeling.md](docs/data-modeling.md) |
 | Streaming and the live map | [docs/streaming.md](docs/streaming.md) |
+| AI assistant | [docs/ai-assistant.md](docs/ai-assistant.md) |
 | CI/CD | [docs/cicd.md](docs/cicd.md) |
 | Security | [docs/security.md](docs/security.md) |
 | Data quality | [docs/data-quality.md](docs/data-quality.md) |
