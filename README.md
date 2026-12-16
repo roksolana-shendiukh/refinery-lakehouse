@@ -33,7 +33,7 @@ Behind them, **data engineers** watch a data quality dashboard, so everyone can 
 - **Weekly batch.** `refinery-eia-ingest` runs every Thursday: fetch → bronze → silver → DQ metrics → gold → ABAC policies.
 - **Live streaming.** A producer pushes AIS through Zerobus into Delta. A live pipeline keeps the latest state of each vessel, and a Databricks App shows it on a map.
 - **Analytics.** The Refinery Analytics dashboard answers 7 business questions. One dashboard serves two views, and ABAC decides what each group sees.
-- **Data quality.** 63 DQX checks, quarantine tables with the reason for every rejected row, and a DQ dashboard.
+- **Data quality.** 108 DQX checks in six DQ dimensions, quarantine tables with the reason for every rejected row, and a DQ dashboard.
 - **AI assistant.** RAG over EIA articles with Vector Search and Model Serving. It always cites sources, refuses when nothing is found, and is evaluated with MLflow.
 - **Platform.** Terraform and Databricks Asset Bundles, GitHub Actions, one service principal per job, ABAC on gold, and secrets in Key Vault.
 
