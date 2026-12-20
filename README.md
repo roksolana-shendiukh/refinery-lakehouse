@@ -52,6 +52,8 @@ Behind them, **data engineers** watch a data quality dashboard, so everyone can 
 |---|---|
 | Architecture | [docs/architecture.md](docs/architecture.md) |
 | Data modeling | [docs/data-modeling.md](docs/data-modeling.md) |
+| Bronze layer | [docs/bronze.md](docs/bronze.md) |
+| Gold layer | [docs/gold.md](docs/gold.md) |
 | Streaming and the live map | [docs/streaming.md](docs/streaming.md) |
 | AI assistant | [docs/ai-assistant.md](docs/ai-assistant.md) |
 | CI/CD | [docs/cicd.md](docs/cicd.md) |
