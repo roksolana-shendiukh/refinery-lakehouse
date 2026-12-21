@@ -29,7 +29,7 @@ app = [
     "databricks-sql-connector>=4.11.0",
     "databricks-sdk",
     "pandas",
-    "openai>=3.66.0",
+    "openai>=3.72.0",
 ]
 
 [tool.uv]
